@@ -1,0 +1,14 @@
+# 核心依赖
+pyOpenSSL
+openai
+python-dotenv
+openpyxl
+
+# GUI依赖
+# 其他可能的依赖（根据项目需要）
+#playwright install chromium
+requests
+beautifulsoup4
+playwright
+#打包
+pyinstaller
